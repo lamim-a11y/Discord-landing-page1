@@ -1,0 +1,1051 @@
+/* ==========================================================================
+   Feature sections (2–7), decorative artwork & scrolling word strip
+   Breakpoints: desktop >= 992px (base), tablet 768–991px, mobile <= 767px
+   ========================================================================== */
+
+/* ------------------------------------------------------------- structure -- */
+.feature-section {
+  position: relative;
+  margin-top: -1px;
+  color: #fff;
+}
+
+.feature-section > .container-huge {
+  position: relative;
+  z-index: 3;
+}
+
+.feature-card {
+  position: relative;
+  z-index: 2;
+  border-radius: 120px;
+  background-repeat: no-repeat;
+}
+
+.feature-inner {
+  display: flex;
+  align-items: center;
+  height: 554px;
+  gap: 34.6px;
+}
+
+.feature-text {
+  position: relative;
+  flex: 0 0 384px;
+  max-width: 384px;
+}
+
+.feature-title {
+  margin: 0 0 10px;
+  font-family: var(--font-nord);
+  font-weight: 800;
+  font-size: 36px;
+  line-height: 33.48px;
+  letter-spacing: -0.36px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.feature-body {
+  margin: 0;
+  font-family: var(--font-ginto);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: normal;
+  color: #fff;
+}
+
+.feature-media {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 554px;
+}
+
+.feature-video-box {
+  width: 727px;
+  height: 554px;
+  border-radius: 104px;
+  overflow: hidden;
+  background: #1c1f6e;
+  transform: translateZ(0);
+}
+
+.feature-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* -------------------------------------------------- per-section theming -- */
+/* Section 2 — Make your group chats more fun */
+.feature-sec-2 {
+  padding: 141px 0 112px;
+  background: url('/assets/images/texture-2.webp') 100% 100% / 93% auto no-repeat;
+}
+.feature-sec-2 .feature-card {
+  padding: 28px 52px 28px 28px;
+  background-image: url('/assets/images/card-bg-2.png');
+  background-size: cover;
+  background-position: 65% 50%;
+}
+.feature-sec-2 .feature-inner {
+  gap: 34.6px;
+}
+.feature-sec-2 .feature-media {
+  order: -1;
+}
+.feature-sec-2 .feature-body {
+  letter-spacing: 0.32px;
+  padding-right: 20px;
+}
+
+/* Section 3 — Stream like you're in the same room */
+.feature-sec-3 {
+  z-index: 4;
+  padding: 95px 0;
+  background: url('/assets/images/texture-3.webp') 50% 50% / 110% auto no-repeat;
+}
+.feature-sec-3 .feature-card {
+  padding: 28px 28px 28px 50px;
+  background-image: url('/assets/images/card-bg-3.png');
+  background-size: cover;
+  background-position: 50% 50%;
+}
+.feature-sec-3 .feature-inner {
+  gap: 42px;
+}
+.feature-sec-3 .feature-body {
+  padding-right: 4px;
+}
+
+/* Section 4 — Hop in when you're free */
+.feature-sec-4 {
+  padding: 95px 0 190px;
+  background: url('/assets/images/texture-4.webp') 0 0 / cover no-repeat;
+}
+.feature-sec-4 .feature-card {
+  padding: 28px 52px 28px 28px;
+  background-image: url('/assets/images/card-bg-4.png');
+  background-size: cover;
+  background-position: 50% 50%;
+}
+.feature-sec-4 .feature-inner {
+  gap: 34.6px;
+}
+.feature-sec-4 .feature-media {
+  order: -1;
+}
+.feature-sec-4 .feature-body {
+  padding-right: 11.2px;
+}
+
+/* Section 5 — See who's around to chill */
+.feature-sec-5 {
+  z-index: 5;
+  padding: 190px 0 136px;
+  background: url('/assets/images/texture-5.webp') 50% 0 / cover no-repeat;
+}
+.feature-sec-5 .feature-card {
+  padding: 28px 28px 28px 53px;
+  background-image: url('/assets/images/card-bg-5.png');
+  background-size: cover;
+  background-position: 50% 50%;
+}
+.feature-sec-5 .feature-inner {
+  gap: 42px;
+}
+.feature-sec-5 .feature-body {
+  padding-right: 4px;
+}
+
+/* Section 6 — Always have something to do together */
+.feature-sec-6 {
+  z-index: 4;
+  padding: 136px 0 151px;
+  background: url('/assets/images/texture-6.webp') 100% -5% / 95% auto no-repeat;
+}
+.feature-sec-6 .feature-card {
+  padding: 28px 60px 28px 28px;
+  background-image: url('/assets/images/card-bg-6.png');
+  background-size: cover;
+  background-position: 75% 50%;
+}
+.feature-sec-6 .feature-inner {
+  gap: 34.6px;
+}
+.feature-sec-6 .feature-media {
+  order: -1;
+}
+.feature-sec-6 .feature-body {
+  padding-right: 11.2px;
+}
+
+/* Section 7 — Wherever you game, hang out here */
+.feature-sec-7 {
+  padding: 151px 0 190px;
+  background: url('/assets/images/texture-7.webp') 0 0 / 93% auto no-repeat;
+}
+.feature-sec-7 .feature-card {
+  padding: 28px 28px 28px 53px;
+  background-image: url('/assets/images/card-bg-7.png'),
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2),
+      rgba(255, 255, 255, 0.12) 12%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0.08) 83%,
+      rgba(255, 255, 255, 0.2)
+    );
+  background-size: cover, auto;
+  background-position: 50% 50%, 0 0;
+  background-repeat: no-repeat, repeat;
+}
+.feature-sec-7 .feature-inner {
+  gap: 42px;
+}
+.feature-sec-7 .feature-body {
+  padding-right: 4px;
+}
+
+/* ==========================================================================
+   Decorative artwork (desktop)
+   ========================================================================== */
+.decor {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.decor-party-wumpus {
+  top: 61px;
+  left: calc(50% + 297px);
+  width: 147px;
+  height: auto;
+  z-index: 0;
+}
+
+.decor-egg {
+  top: 574px;
+  left: -24px;
+  width: 432px;
+  height: 250.5px;
+  z-index: 0;
+}
+
+.decor-egg img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 221.5px;
+  height: auto;
+}
+
+.decor-clyde-cube {
+  top: -52px;
+  left: 16px;
+  width: 145px;
+  height: auto;
+  z-index: 0;
+}
+
+.decor-box {
+  top: -22.6px;
+  left: calc(50% + 382.2px);
+  width: 217px;
+  height: auto;
+  z-index: 4;
+}
+
+.decor-eyes {
+  top: 662px;
+  left: -8px;
+  width: 150px;
+  height: 132px;
+  z-index: 1;
+  overflow: visible;
+  transform: scaleX(-1);
+}
+
+.decor-coin {
+  top: -104px;
+  left: 4px;
+  width: 210px;
+  height: auto;
+  z-index: 2;
+}
+
+.decor-set {
+  top: 13px;
+  left: calc(50% - 671px);
+  width: 227px;
+  height: auto;
+  z-index: 4;
+}
+
+.decor-characters {
+  position: absolute;
+  top: 136px;
+  left: calc(50% + 218px);
+  width: 402px;
+  height: 0;
+  pointer-events: none;
+}
+
+.decor-characters-hunds {
+  position: absolute;
+  left: -91.2px;
+  top: -126.4px;
+  width: 201px;
+  height: 344.9px;
+}
+
+.decor-characters-bot {
+  position: relative;
+  display: block;
+  width: 201px;
+  height: auto;
+  z-index: 4;
+}
+
+.decor-characters-woman {
+  position: absolute;
+  left: -11px;
+  top: 136.5px;
+  width: 201px;
+  height: auto;
+}
+
+.decor-characters-garfield {
+  position: absolute;
+  left: 68.9px;
+  top: -149.8px;
+  width: 221.1px;
+  height: auto;
+}
+
+.decor-plump {
+  top: -158.5px;
+  left: calc(50% + 308px);
+  width: 293px;
+  height: auto;
+  z-index: 0;
+}
+
+/* ==========================================================================
+   Marquee — scrolling word strip between sections 4 and 5
+   ========================================================================== */
+.line-wr-home {
+  position: relative;
+  z-index: 6;
+  height: 140px;
+  margin-top: -1px;
+  overflow: hidden;
+}
+
+.line-animation {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 140px;
+  background: url('/assets/images/line-texture.png') 50% 50% / cover no-repeat;
+  overflow: hidden;
+}
+
+.line-move {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 36px;
+  will-change: transform;
+  animation: line-scroll 32s linear infinite;
+}
+
+.line-images {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 56px;
+  padding-right: 0;
+}
+
+.line-mark {
+  display: block;
+  flex: none;
+  width: 36px;
+  height: auto;
+}
+
+.line-text {
+  flex: none;
+  font-family: var(--font-nord);
+  font-weight: 700;
+  font-size: 61px;
+  line-height: 25px;
+  letter-spacing: -0.61px;
+  text-transform: uppercase;
+  color: #fff;
+  white-space: nowrap;
+}
+
+@keyframes line-scroll {
+  from {
+    transform: translate3d(-392px, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(-25% - 401px), 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .line-move {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Tablet — 768px to 991px
+   ========================================================================== */
+@media (max-width: 991px) {
+  .feature-section > .container-huge {
+    max-width: 882px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .feature-card {
+    border-radius: 64px;
+  }
+
+  .feature-inner {
+    height: auto;
+    gap: 40px;
+  }
+
+  .feature-text {
+    flex: 0 0 276px;
+    max-width: 276px;
+  }
+
+  .feature-title {
+    margin-bottom: 10px;
+    font-size: 27px;
+    line-height: 25.11px;
+    letter-spacing: -0.27px;
+  }
+
+  .feature-body {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0.32px;
+  }
+
+  .feature-media {
+    flex: 1 1 0;
+    height: auto;
+    min-width: 0;
+  }
+
+  .feature-video-box {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 727 / 554;
+    border-radius: 56px;
+  }
+
+  /* Section 2 */
+  .feature-sec-2 {
+    padding: 98px 0 115px;
+    background-size: 1000px auto;
+    background-position: 110% 0;
+  }
+  .feature-sec-2 .feature-card {
+    padding: 20px;
+    background-position: 100% 50%;
+  }
+  .feature-sec-2 .feature-inner {
+    gap: 34.6px;
+    height: 259.828px;
+  }
+  .feature-sec-2 .feature-media {
+    flex: 0 0 337.4px;
+    width: 337.4px;
+    height: 259.828px;
+  }
+  .feature-sec-2 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-2 .feature-body {
+    padding-right: 0;
+    letter-spacing: 0.32px;
+  }
+
+  /* Section 3 */
+  .feature-sec-3 {
+    padding: 115px 0 130px;
+    background-size: 1280px auto;
+    background-position: 0 0;
+  }
+  .feature-sec-3 .feature-card {
+    padding: 20px 20px 20px 37px;
+  }
+  .feature-sec-3 .feature-inner {
+    gap: 42px;
+    height: 253.219px;
+  }
+  .feature-sec-3 .feature-media {
+    flex: 0 0 313px;
+    width: 313px;
+    height: 241px;
+  }
+  .feature-sec-3 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-3 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Section 4 */
+  .feature-sec-4 {
+    padding: 130px 0 180px;
+    background-size: cover;
+    background-position: 0 0;
+  }
+  .feature-sec-4 .feature-card {
+    padding: 20px;
+  }
+  .feature-sec-4 .feature-inner {
+    gap: 40px;
+    height: 255.672px;
+  }
+  .feature-sec-4 .feature-media {
+    flex: 0 0 332px;
+    width: 332px;
+    height: 255.672px;
+  }
+  .feature-sec-4 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-4 .feature-body {
+    padding-right: 0;
+  }
+
+  /* Section 5 */
+  .feature-sec-5 {
+    padding: 154px 0 130px;
+    background-size: cover;
+    background-position: 0 0;
+  }
+  .feature-sec-5 .feature-card {
+    padding: 20px 20px 20px 37px;
+  }
+  .feature-sec-5 .feature-inner {
+    gap: 42px;
+    height: 241.031px;
+  }
+  .feature-sec-5 .feature-media {
+    flex: 0 0 313px;
+    width: 313px;
+    height: 241px;
+  }
+  .feature-sec-5 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-5 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Section 6 */
+  .feature-sec-6 {
+    padding: 130px 0 80px;
+    background-size: 95% auto;
+    background-position: 0 0;
+  }
+  .feature-sec-6 .feature-card {
+    padding: 20px;
+    background-position: 50% 50%;
+  }
+  .feature-sec-6 .feature-inner {
+    gap: 40px;
+    height: 255.672px;
+  }
+  .feature-sec-6 .feature-media {
+    flex: 0 0 332px;
+    width: 332px;
+    height: 255.672px;
+  }
+  .feature-sec-6 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-6 .feature-body {
+    padding-right: 0;
+  }
+
+  /* Section 7 */
+  .feature-sec-7 {
+    padding: 80px 0 146px;
+    background-size: 93% auto;
+    background-position: 0 0;
+  }
+  .feature-sec-7 .feature-card {
+    padding: 20px 20px 20px 37px;
+    background-image: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2),
+      rgba(255, 255, 255, 0.12) 12%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0.08) 83%,
+      rgba(255, 255, 255, 0.2)
+    );
+    background-size: auto;
+    background-position: 0 0;
+    background-repeat: repeat;
+  }
+  .feature-sec-7 .feature-inner {
+    gap: 42px;
+    height: 241.031px;
+  }
+  .feature-sec-7 .feature-media {
+    flex: 0 0 313px;
+    width: 313px;
+    height: 241px;
+  }
+  .feature-sec-7 .feature-video-box {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-sec-7 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Tablet decor */
+  .decor-party-wumpus {
+    top: 38px;
+    left: calc(50% + 111px);
+    width: 105px;
+  }
+
+  .decor-egg {
+    top: 367px;
+    left: -84px;
+    width: 368px;
+    height: 250.5px;
+  }
+
+  .decor-egg img {
+    width: 221.5px;
+  }
+
+  .decor-clyde-cube {
+    top: 351px;
+    left: 121px;
+    width: 218px;
+  }
+
+  .decor-box {
+    top: 2px;
+    left: auto;
+    right: -8px;
+    width: 180px;
+  }
+
+  .decor-eyes {
+    top: 392px;
+    left: -24px;
+    width: 100px;
+    height: 88px;
+  }
+
+  .decor-coin {
+    top: -50px;
+    left: -56px;
+    width: 142px;
+  }
+
+  .decor-set {
+    top: 333px;
+    left: 3px;
+    width: 142px;
+  }
+
+  .decor-characters {
+    top: 130px;
+    left: calc(50% + 130px);
+    width: 214px;
+  }
+
+  .decor-characters-hunds {
+    left: -38.4px;
+    top: -67.2px;
+    width: 107px;
+    height: 186.8px;
+  }
+
+  .decor-characters-bot {
+    width: 107px;
+  }
+
+  .decor-characters-woman {
+    left: -8px;
+    top: 72.6px;
+    width: 107px;
+  }
+
+  .decor-characters-garfield {
+    left: 47.7px;
+    top: -76.8px;
+    width: 111.3px;
+  }
+
+  .decor-plump {
+    top: -129.5px;
+    left: auto;
+    right: 59px;
+    width: 153px;
+  }
+
+  /* Marquee (tablet) */
+  .line-wr-home,
+  .line-animation {
+    height: 105px;
+  }
+
+  .line-text {
+    font-size: 47px;
+    line-height: 20px;
+    letter-spacing: -0.47px;
+  }
+
+  /* Section 7 — card uses only linear gradient */
+  .feature-sec-7 .feature-card {
+    padding: 20px 20px 20px 37px;
+    background-image: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2),
+      rgba(255, 255, 255, 0.12) 12%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0.08) 83%,
+      rgba(255, 255, 255, 0.2)
+    );
+    background-size: auto;
+    background-position: 0 0;
+    background-repeat: repeat;
+  }
+}
+
+/* ==========================================================================
+   Mobile — 767px and below
+   ========================================================================== */
+@media (max-width: 767px) {
+  .feature-section > .container-huge {
+    max-width: 882px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .feature-card {
+    border-radius: 56px;
+  }
+
+  .feature-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    height: auto;
+  }
+
+  .feature-text,
+  .feature-media {
+    order: 0 !important;
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+  }
+
+  .feature-text {
+    max-width: none;
+    padding: 0 15.6px;
+  }
+
+  .feature-title {
+    margin-bottom: 10px;
+    font-size: 27px;
+    line-height: 24.3px;
+    letter-spacing: -0.27px;
+  }
+
+  .feature-body {
+    font-size: 16px;
+    line-height: 20.8px;
+    letter-spacing: 0.32px;
+    padding-right: 4px;
+  }
+
+  .feature-video-box {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 306 / 233;
+    border-radius: 48px;
+  }
+
+  /* Higher-specificity overrides for the per-section tablet sizes above */
+  .feature-section .feature-inner {
+    height: auto;
+  }
+
+  .feature-section .feature-media {
+    flex: none;
+    width: 100%;
+    height: auto;
+  }
+
+  .feature-section .feature-video-box {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 306 / 233;
+    border-radius: 48px;
+  }
+
+  /* Section 2 */
+  .feature-sec-2 {
+    padding: 98px 0 103.2px;
+    background-size: 1200px auto;
+    background-position: 50% 0;
+  }
+  .feature-sec-2 .feature-card {
+    padding: 28px 18px 18px;
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.07));
+    background-size: auto;
+    background-position: 40% 50%;
+  }
+  .feature-sec-2 .feature-inner {
+    gap: 40px;
+  }
+  .feature-sec-2 .feature-body {
+    padding-right: 0;
+    line-height: 19px;
+  }
+
+  /* Section 3 */
+  .feature-sec-3 {
+    padding: 115px 0 110px;
+    background-size: auto 100%;
+    background-position: 25% 0;
+  }
+  .feature-sec-3 .feature-card {
+    padding: 28px 18px 18px;
+  }
+  .feature-sec-3 .feature-inner {
+    gap: 40px;
+  }
+  .feature-sec-3 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Section 4 */
+  .feature-sec-4 {
+    padding: 130px 0 80px;
+    background-size: 1200px auto;
+    background-position: 50% 2%;
+  }
+  .feature-sec-4 .feature-card {
+    padding: 28px 18px 18px;
+  }
+  .feature-sec-4 .feature-inner {
+    gap: 40px;
+  }
+  .feature-sec-4 .feature-body {
+    padding-right: 0;
+  }
+
+  /* Section 5 */
+  .feature-sec-5 {
+    padding: 144px 0 106px;
+    background-image: url('/assets/images/texture-5-mobile.svg');
+    background-size: 1200px auto;
+    background-position: 50% 15%;
+  }
+  .feature-sec-5 .feature-card {
+    padding: 28px 18px 18px;
+  }
+  .feature-sec-5 .feature-inner {
+    gap: 42px;
+  }
+  .feature-sec-5 .feature-title {
+    max-width: 90%;
+  }
+  .feature-sec-5 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Section 6 */
+  .feature-sec-6 {
+    padding: 130px 0 108px;
+    background-size: auto 100%;
+    background-position: 0 0;
+  }
+  .feature-sec-6 .feature-card {
+    padding: 32px 24px 24px;
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.07));
+    background-size: auto;
+    background-position: 50% 50%;
+  }
+  .feature-sec-6 .feature-inner {
+    gap: 40px;
+  }
+  .feature-sec-6 .feature-text {
+    padding: 0 15.6px;
+  }
+  .feature-sec-6 .feature-body {
+    padding-right: 0;
+  }
+
+  /* Mobile sec6 character z-order: bot above card (z-index 4), woman/garfield below card */
+  .feature-sec-6 .decor-characters-bot {
+    z-index: 4;
+  }
+  .feature-sec-6 .decor-characters-woman,
+  .feature-sec-6 .decor-characters-garfield {
+    z-index: 1;
+  }
+
+  /* Section 7 */
+  .feature-sec-7 {
+    padding: 120px 0 263px;
+    background-size: 93% auto;
+    background-position: 0 0;
+  }
+  .feature-sec-7 .feature-card {
+    padding: 28px 18px 18px;
+    background-image: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.2),
+      rgba(255, 255, 255, 0.12) 12%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0.08) 83%,
+      rgba(255, 255, 255, 0.2)
+    );
+    background-size: auto;
+    background-position: 0 0;
+    background-repeat: repeat;
+  }
+  .feature-sec-7 .feature-inner {
+    gap: 42px;
+  }
+  .feature-sec-7 .feature-body {
+    padding-right: 4px;
+  }
+
+  /* Mobile decor */
+  .decor-party-wumpus {
+    top: 39.6px;
+    left: calc(50% - 14px);
+    width: 105px;
+  }
+
+  .decor-egg {
+    top: 633px;
+    left: -56px;
+    width: 384px;
+    height: 215.9px;
+  }
+
+  .decor-egg img {
+    width: 190px;
+  }
+
+  .decor-clyde-cube {
+    top: 620px;
+    left: 45px;
+    width: 172px;
+  }
+
+  .decor-box {
+    top: 676.6px;
+    left: 308.5px;
+    right: auto;
+    width: 163px;
+    opacity: 0.6;
+    border-radius: 14px;
+    filter: blur(3px);
+    transform: rotate(10deg);
+    z-index: 1;
+  }
+
+  .decor-eyes {
+    top: 700px;
+    left: -20px;
+    width: 72px;
+    height: 65px;
+  }
+
+  .decor-coin {
+    top: -48px;
+    left: -52px;
+    width: 132px;
+  }
+
+  .decor-set {
+    top: 636.4px;
+    left: -17px;
+    width: 108px;
+  }
+
+  .decor-characters {
+    top: 130px;
+    left: calc(50% - 17px);
+    width: 188px;
+  }
+
+  .decor-characters-hunds {
+    left: -22.4px;
+    top: -56px;
+    width: 90.2px;
+    height: 157.5px;
+  }
+
+  .decor-characters-bot {
+    width: 90.2px;
+  }
+
+  .decor-characters-woman {
+    left: -8px;
+    top: 60.1px;
+    width: 90.2px;
+  }
+
+  .decor-characters-garfield {
+    left: 51.3px;
+    top: -67.2px;
+    width: 97.8px;
+  }
+
+  .decor-plump {
+    top: -6px;
+    left: auto;
+    right: -26px;
+    width: 134px;
+  }
+
+  /* Marquee is hidden on phones, as on the live site */
+  .line-wr-home {
+    display: none;
+  }
+}
